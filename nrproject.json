@@ -16,6 +16,20 @@
         "source install/setup.bash",
         "exec ros2 launch py_talker talker_listener.launch.py"
       ]
+    },
+    "talker": {
+      "start": [
+        "source .venv/bin/activate",
+        "source install/setup.bash",
+        "exec ros2 launch py_talker talker.launch.py"
+      ]
+    },
+    "listener": {
+      "start": [
+        "source .venv/bin/activate",
+        "source install/setup.bash",
+        "exec ros2 launch py_talker listener.launch.py"
+      ]
     }
   }
 }
