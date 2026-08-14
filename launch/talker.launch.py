@@ -27,7 +27,7 @@ def generate_launch_description() -> LaunchDescription:
             description='Text prefixed to every message.'),
 
         Node(
-            package='py_talker',
+            package='nr_py_talker',
             executable='talker',
             name='talker',
             output='screen',

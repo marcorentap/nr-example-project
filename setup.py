@@ -2,7 +2,7 @@ from glob import glob
 
 from setuptools import find_packages, setup
 
-package_name = 'py_talker'
+package_name = 'nr_py_talker'
 
 setup(
     name=package_name,
@@ -21,8 +21,8 @@ setup(
     license='Apache-2.0',
     entry_points={
         'console_scripts': [
-            'talker = py_talker.talker:main',
-            'listener = py_talker.listener:main',
+            'talker = nr_py_talker.talker:main',
+            'listener = nr_py_talker.listener:main',
         ],
     },
 )

@@ -1,4 +1,4 @@
-# py_talker
+# nr_py_talker
 
 ROS 2 talker/listener publishing host telemetry on `chatter`.
 
@@ -27,7 +27,7 @@ venv interpreter.
 ```bash
 source .venv/bin/activate
 source install/setup.bash
-ros2 launch py_talker talker_listener.launch.py
+ros2 launch nr_py_talker talker_listener.launch.py
 ```
 
 | Launch file | Nodes |
@@ -47,5 +47,5 @@ Ctrl-C to stop.
 | `greeting` | `Hello ROS 2` | talker, talker_listener |
 
 ```bash
-ros2 launch py_talker talker_listener.launch.py topic:=telemetry period:=0.5 greeting:='Hi there'
+ros2 launch nr_py_talker talker_listener.launch.py topic:=telemetry period:=0.5 greeting:='Hi there'
 ```

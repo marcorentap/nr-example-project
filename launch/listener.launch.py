@@ -19,7 +19,7 @@ def generate_launch_description() -> LaunchDescription:
             description='Topic the listener subscribes to.'),
 
         Node(
-            package='py_talker',
+            package='nr_py_talker',
             executable='listener',
             name='listener',
             output='screen',

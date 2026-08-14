@@ -10,7 +10,7 @@ import humanize
 from rclpy.node import Node
 from std_msgs.msg import String
 
-from py_talker.runtime import run_node
+from nr_py_talker.runtime import run_node
 
 DEFAULT_TOPIC = 'chatter'
 
