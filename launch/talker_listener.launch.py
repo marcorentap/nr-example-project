@@ -19,7 +19,7 @@ def generate_launch_description() -> LaunchDescription:
             'topic', default_value='chatter',
             description='Topic shared by the talker and the listener.'),
         DeclareLaunchArgument(
-            'period', default_value='1.0',
+            'period', default_value='0.03',
             description='Seconds between published messages.'),
         DeclareLaunchArgument(
             'greeting', default_value='Hello ROS 2',
